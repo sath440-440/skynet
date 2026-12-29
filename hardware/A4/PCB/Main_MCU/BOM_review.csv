@@ -1,0 +1,134 @@
+Ref,Value,Schematic MPN (unverified),Layout footprint,Review
+U2,TMUX1511PWR,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Verify package and rating
+C5,100n,C0603X7R160-104KNE,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+U4,TMUX1511PWR,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Verify package and rating
+C8,100n,C0603X7R160-104KNE,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+U3,TMUX1511PWR,TMUX1511PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Verify package and rating
+C6,100n,C0603X7R160-104KNE,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+J18,Power telemetry,HX-GH1.25-4PWT,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+J17,CC3551E,HX-GH1.25-3PWT,Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+J15,PGA460,HX-GH1.25-3PWT,Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+R5,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R33,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+J2,SWD,FTSH-105-01-L-DV-K-TR,Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical_SMD,"Confirm mating family, pin 1 and land pattern"
+TP3,Test pad,Test pad,TestPoint:TestPoint_Pad_D1.5mm,Verify package and rating
+TP4,Test pad,Test pad,TestPoint:TestPoint_Pad_D1.5mm,Verify package and rating
+#PWR0024,+3V3,,,Verify package and rating
+#PWR0025,GND,,,Verify package and rating
+#PWR0026,GND,,,Verify package and rating
+#PWR0027,+3V3,,,Verify package and rating
+#PWR0028,GND,,,Verify package and rating
+#PWR0029,+3V3,,,Verify package and rating
+#PWR0030,+3V3,,,Verify package and rating
+#PWR0031,+3V3,,,Verify package and rating
+#PWR0032,GND,,,Verify package and rating
+#PWR0033,GND,,,Verify package and rating
+#PWR0034,GND,,,Verify package and rating
+#PWR0035,GND,,,Verify package and rating
+#PWR0036,GND,,,Verify package and rating
+#PWR0037,GND,,,Verify package and rating
+#PWR0038,GND,,,Verify package and rating
+J3,Wheel feedback,HX-GH1.25-4PWT,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+J7,Motor driver,GH-5A-LT-P,Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+R11,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R16,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+J4,Wheel feedback,HX-GH1.25-4PWT,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+J8,Motor driver,GH-5A-LT-P,Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+R12,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R17,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+J5,Wheel feedback,HX-GH1.25-4PWT,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+J9,Motor driver,GH-5A-LT-P,Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+R13,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R18,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+J6,Wheel feedback,HX-GH1.25-4PWT,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+J10,Motor driver,GH-5A-LT-P,Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+R14,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R19,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+#PWR0039,+3V3,,,Verify package and rating
+#PWR0040,GND,,,Verify package and rating
+#PWR0041,GND,,,Verify package and rating
+#PWR0042,GND,,,Verify package and rating
+#PWR0043,+3V3,,,Verify package and rating
+#PWR0044,+3V3,,,Verify package and rating
+#PWR0045,GND,,,Verify package and rating
+#PWR0046,GND,,,Verify package and rating
+#PWR0047,GND,,,Verify package and rating
+#PWR0048,+3V3,,,Verify package and rating
+#PWR0049,+3V3,,,Verify package and rating
+#PWR0050,GND,,,Verify package and rating
+#PWR0051,GND,,,Verify package and rating
+#PWR0052,GND,,,Verify package and rating
+#PWR0053,+3V3,,,Verify package and rating
+#PWR0054,+3V3,,,Verify package and rating
+#PWR0055,GND,,,Verify package and rating
+#PWR0056,GND,,,Verify package and rating
+#PWR0057,GND,,,Verify package and rating
+#PWR0058,+3V3,,,Verify package and rating
+U1,MSPM0G3507SPMR,MSPM0G3507SPMR,Package_QFP:LQFP-64_10x10mm_P0.5mm,Verify package and rating
+J1,3.3 V input,BM02B-PASS-TFT(LF)(SN),Connector_JST:JST_PH_B2B-PH-SM4-TB_1x02-1MP_P2.00mm_Vertical,"Confirm mating family, pin 1 and land pattern"
+C1,10u,CL10A106KP8NNNC,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+C2,100n,C0603X7R160-104KNE,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+TP1,Test pad,Test pad,TestPoint:TestPoint_Pad_D1.5mm,Verify package and rating
+TP2,Test pad,Test pad,TestPoint:TestPoint_Pad_D1.5mm,Verify package and rating
+C3,470n,CC0603KRX7R6BB474,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+R1,47k,0603WAF4702T5E,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+C4,10n,0603X7R103K160NT,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+SW1,RESET,RKB2SJG250SMTRLFS,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,Verify package and rating
+TP5,Test pad,Test pad,TestPoint:TestPoint_Pad_D1.5mm,Verify package and rating
+R2,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+D2,Blue,LTST-C190TBKT,LED_SMD:LED_0603_1608Metric,Verify package and rating
+R8,330,0603WAF3300T5E,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+D3,Red,KT-0603R,LED_SMD:LED_0603_1608Metric,Verify package and rating
+R9,680,0603WAF6800T5E,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R4,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R6,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R15,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+J19,Bumper,HX-GH1.25-2PWT,Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+R10,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+C7,1u,CC0603KRX7R6BB105,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+R7,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R3,680,0603WAF6800T5E,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+D1,Green,LTST-C190KGKT,LED_SMD:LED_0603_1608Metric,Verify package and rating
+#PWR0009,+3V3,,,Verify package and rating
+#PWR0010,GND,,,Verify package and rating
+#PWR0011,GND,,,Verify package and rating
+#PWR0012,GND,,,Verify package and rating
+#PWR0013,GND,,,Verify package and rating
+#PWR0014,+3V3,,,Verify package and rating
+#PWR0015,+3V3,,,Verify package and rating
+#PWR0016,GND,,,Verify package and rating
+#PWR0017,+3V3,,,Verify package and rating
+#PWR0018,GND,,,Verify package and rating
+#PWR0019,GND,,,Verify package and rating
+#PWR0020,GND,,,Verify package and rating
+#PWR0021,+3V3,,,Verify package and rating
+#PWR0022,+3V3,,,Verify package and rating
+#PWR0023,GND,,,Verify package and rating
+J20,Lights J2,Lights J2,Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+J11,SPI chain,BM09B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM09B-GHS-TBT_1x09-1MP_P1.25mm_Vertical,"Confirm mating family, pin 1 and land pattern"
+R20,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R21,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R22,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R23,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R24,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+J12,Servo 1,HX-GH1.25-2PWT,Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+R27,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R25,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+J13,Servo 2,HX-GH1.25-2PWT,Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+R28,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R26,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+J14,Servo 3,HX-GH1.25-2PWT,Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+R29,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+J16,OPT3101,SH-GH1.25-6PLB,Connector_JST:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+R30,2.2k,0603WAF2201T5E,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R31,2.2k,0603WAF2201T5E,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R32,10k,CRGCQ0603F10K,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+#PWR0059,+3V3,,,Verify package and rating
+#PWR0060,GND,,,Verify package and rating
+#PWR0061,+3V3,,,Verify package and rating
+#PWR0062,GND,,,Verify package and rating
+#PWR0063,GND,,,Verify package and rating
+#PWR0064,GND,,,Verify package and rating
+#PWR0065,+3V3,,,Verify package and rating
+#PWR0066,GND,,,Verify package and rating
+#PWR0067,GND,,,Verify package and rating

@@ -1,0 +1,84 @@
+Ref,Port,Pin,Net
+J18,Power telemetry,1,/Signal_switches/CURRENT_ADC
+J18,Power telemetry,2,/Signal_switches/BAT_VOLTAGE_ADC
+J18,Power telemetry,3,GND
+J18,Power telemetry,4,/Signal_switches/ESTOP_STATUS
+J17,CC3551E,1,GND
+J17,CC3551E,2,/Signal_switches/MSP_TX_TO_CC35
+J17,CC3551E,3,/Signal_switches/MSP_RX_FROM_CC35
+J15,PGA460,1,GND
+J15,PGA460,2,/Signal_switches/MSP_UART_TX
+J15,PGA460,3,/Signal_switches/MSP_UART_RX
+J2,SWD,1,/Signal_switches/PROBE_VTREF
+J2,SWD,2,/Signal_switches/PROBE_SWDIO
+J2,SWD,3,GND
+J2,SWD,4,/Signal_switches/PROBE_SWCLK
+J2,SWD,5,GND
+J2,SWD,6,unconnected-(J2-Pad6)
+J2,SWD,7,unconnected-(J2-Pad7)
+J2,SWD,8,unconnected-(J2-Pad8)
+J2,SWD,9,GND
+J2,SWD,10,/Signal_switches/PROBE_NRST
+J3,Wheel feedback,1,+3V3
+J3,Wheel feedback,2,GND
+J3,Wheel feedback,3,FL_SPEED
+J3,Wheel feedback,4,FL_DIR
+J7,Motor driver,1,GND
+J7,Motor driver,2,FL_PWM_ENABLE
+J7,Motor driver,3,FL_PHASE
+J7,Motor driver,4,MOTOR_NSLEEP
+J7,Motor driver,5,FL_NFAULT
+J4,Wheel feedback,1,+3V3
+J4,Wheel feedback,2,GND
+J4,Wheel feedback,3,FR_SPEED
+J4,Wheel feedback,4,FR_DIR
+J8,Motor driver,1,GND
+J8,Motor driver,2,FR_PWM_ENABLE
+J8,Motor driver,3,FR_PHASE
+J8,Motor driver,4,MOTOR_NSLEEP
+J8,Motor driver,5,FR_NFAULT
+J5,Wheel feedback,1,+3V3
+J5,Wheel feedback,2,GND
+J5,Wheel feedback,3,RL_SPEED
+J5,Wheel feedback,4,RL_DIR
+J9,Motor driver,1,GND
+J9,Motor driver,2,RL_PWM_ENABLE
+J9,Motor driver,3,RL_PHASE
+J9,Motor driver,4,MOTOR_NSLEEP
+J9,Motor driver,5,RL_NFAULT
+J6,Wheel feedback,1,+3V3
+J6,Wheel feedback,2,GND
+J6,Wheel feedback,3,RR_SPEED
+J6,Wheel feedback,4,RR_DIR
+J10,Motor driver,1,GND
+J10,Motor driver,2,RR_PWM_ENABLE
+J10,Motor driver,3,RR_PHASE
+J10,Motor driver,4,MOTOR_NSLEEP
+J10,Motor driver,5,RR_NFAULT
+J1,3.3 V input,1,+3V3
+J1,3.3 V input,2,GND
+J19,Bumper,1,/BUMPER_RAW
+J19,Bumper,2,GND
+J20,Lights J2,1,/LIGHT_EN
+J20,Lights J2,2,GND
+J11,SPI chain,1,+3V3
+J11,SPI chain,2,GND
+J11,SPI chain,3,SPI_SCLK
+J11,SPI chain,4,SPI_MOSI
+J11,SPI chain,5,SPI_MISO
+J11,SPI chain,6,ARM_CS1
+J11,SPI chain,7,ARM_CS2
+J11,SPI chain,8,ARM_CS3
+J11,SPI chain,9,ARM_ALERT
+J12,Servo 1,1,/Arm_and_optics/SERVO1_PWM
+J12,Servo 1,2,GND
+J13,Servo 2,1,/Arm_and_optics/SERVO2_PWM
+J13,Servo 2,2,GND
+J14,Servo 3,1,/Arm_and_optics/SERVO3_PWM
+J14,Servo 3,2,GND
+J16,OPT3101,1,+3V3
+J16,OPT3101,2,GND
+J16,OPT3101,3,I2C_SCL
+J16,OPT3101,4,I2C_SDA
+J16,OPT3101,5,OPT_RESET_N
+J16,OPT3101,6,OPT_DATA_READY

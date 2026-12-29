@@ -1,0 +1,14 @@
+** Drc report for ServoPower.kicad_pcb **
+** Created on 2026-12-19T19:55:35-0600 **
+
+** Found 0 DRC violations **
+
+** Found 1 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(124.7000 mm, 100.0000 mm): Pad 4 [/FB] of U2 on F.Cu
+    @(121.5000 mm, 80.0000 mm): Track [/FB] on F.Cu, length 3.2000 mm
+
+** Found 0 Footprint errors **
+
+** End of Report **

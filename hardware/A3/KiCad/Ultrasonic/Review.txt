@@ -1,0 +1,10 @@
+SKYNET 08 | Preliminary review | No PCB or production footprints
+Use Ultrasonic.kicad_pro. Source is in KiCad 9 schematic format. ERC and PDF export used KiCad 10.0.8. Power flags represent expected external power and the path through D1/R1.
+
+TI review questions
+1. Confirm transformer drive and the appropriate remote transducer for the required minimum and maximum range. T1 pin numbers follow the example winding arrangement, not a released part. Confirm SMT availability, ratio, saturation, winding polarity, burst drive and transient protection. No optional secondary decoupling transistor is fitted.
+2. Review the assumed 9 to 12.6 V battery range, input suppression, inrush, R1/R2 losses, bulk capacitor ripple and OUTA/B voltage excursions. Select D1 and any additional transient clamps before testing.
+3. Check C5 tuning and receive network. At the example 58.5 kHz, Table 8-2 yields 363 pF and 41.0 nF. C6 and C7 are illustrative. Verify voltage ratings, damping, ring-down and signal integrity with the actual transducer.
+4. Verify 3.3 V UART startup, TEST pull-down, power sequencing, the remote cable and the shared ground between J1 and J2. IO and DECPL are unused. SCLK grounded. Keep TEST mux disabled.
+5. Select surface-mount J1/J2 connections and surface cable lands for J3. Confirm harness orientation and compatibility. J1 pins 1/2 match Power J10 pins 1/2. J2 pins 1/2/3 match Main J15 pins 1/2/3. Pin 2 carries MSP TX to RXD. Pin 3 carries TXD to MSP RX.
+Reference https://www.ti.com/lit/ds/symlink/pga460.pdf sections 5, 7.3.12 and 8.2.1.

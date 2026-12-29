@@ -1,0 +1,33 @@
+Ref,Port,Pin,Net
+J11,Feed,1,VBAT_LOAD
+J11,Feed,2,unconnected-(J11-Pad2)
+J12,Return,1,/Distribution/VBAT_ACTUATOR
+J12,Return,2,unconnected-(J12-Pad2)
+J13,Stop interface,1,/Distribution/ESTOP_CTRL_FUSED
+J13,Stop interface,2,GND
+J13,Stop interface,3,/Distribution/ESTOP_AUX_DRY
+J13,Stop interface,4,GND
+J10,Ultrasonic,1,/Distribution/VBAT_US_FUSED
+J10,Ultrasonic,2,GND
+J5,Front left,1,/Distribution/VBAT_FL_FUSED
+J5,Front left,2,GND
+J6,Front right,1,/Distribution/VBAT_FR_FUSED
+J6,Front right,2,GND
+J7,Rear left,1,/Distribution/VBAT_RL_FUSED
+J7,Rear left,2,GND
+J8,Rear right,1,/Distribution/VBAT_RR_FUSED
+J8,Rear right,2,GND
+J9,Arm,1,/Distribution/VBAT_ARM_FUSED
+J9,Arm,2,GND
+J3,Servo logic and lamps,1,/5V_regulator/+5V
+J3,Servo logic and lamps,2,GND
+J1,XT60,3,unconnected-(J1-Pad3)
+J1,XT60,4,unconnected-(J1-Pad4)
+J1,XT60,1,GND
+J1,XT60,2,/VBAT_RAW
+J4,MCU telemetry,1,/CURRENT_ADC
+J4,MCU telemetry,2,/BAT_VOLTAGE_ADC
+J4,MCU telemetry,3,GND
+J4,MCU telemetry,4,ESTOP_STATUS
+J2,MSP and sensor bus,1,+3V3
+J2,MSP and sensor bus,2,GND

@@ -1,0 +1,14 @@
+Ref,Value,Footprint
+C1,100n,C_0603_1608Metric
+J1,MCU J12,JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal
+J2,MCU J13,JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal
+J3,MCU J14,JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal
+J4,Servo 1,PinHeader_1x03_P2.54mm_Vertical_SMD_Pin1Right
+J5,Servo 2,PinHeader_1x03_P2.54mm_Vertical_SMD_Pin1Right
+J6,Servo 3,PinHeader_1x03_P2.54mm_Vertical_SMD_Pin1Right
+J8,Power J3,JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal
+R1,100R,R_0603_1608Metric
+R2,100R,R_0603_1608Metric
+R3,100R,R_0603_1608Metric
+U1,SN74AHCT125PWR,TSSOP-14_4.4x5mm_P0.65mm
+J7,6V cable,Feed

@@ -1,0 +1,11 @@
+56 x 42 mm, R2 corners. Four 2.2 mm holes for M2 hardware on a 48 x 34 mm pattern.
+Origin upper left. Centers (4,4), (52,4), (4,38), (52,38) mm. Check actual bracket fit.
+Mount beside Servo IO on the stationary arm base. Anchor both harnesses to the chassis.
+J1 from Power J9. Pin 1 fused actuator battery, pin 2 ground.
+J2 to Servo IO J7. Pin 1 nominal 6 V, pin 2 ground. Both terminals use hand-solder pads.
+Review only. U2 pin 4 remains unrouted. The original shared FB schematic is preserved.
+TI SLVUCT1 Fig. 4-1 grounds U2 FB1. Confirm before finalizing the 6 V variant.
+Check enable timing, compensation, phase sharing, stalled servos and braking transients.
+Verify RCH0028B custom lands, paste, filled capped vias, and assembly tolerances.
+Check input fuse, harness ampacity, capacitor DC bias, copper loss and temperature rise.
+Four copper layers. Regulator models are simplified. No fabrication release.

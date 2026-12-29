@@ -1,0 +1,11 @@
+Ref,Value,Package,Part number or proposed choice,Status
+D1,White LED,LED_1206_3216Metric,TBD,Provisional
+D2,White LED,LED_1206_3216Metric,TBD,Provisional
+F1,250mA provisional,Fuse_1206_3216Metric,TBD,Provisional
+J1,Power J3 split,JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal,S2B-PH-SM4-TB(LF)(SN),Provisional
+J2,MSP J20,JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,SM02B-SRSS-TB(LF)(SN),Provisional
+Q1,AO3400A,SOT-23,AO3400A,Provisional
+R1,120R / 0.25W,R_1206_3216Metric,TBD,Provisional
+R2,120R / 0.25W,R_1206_3216Metric,TBD,Provisional
+R3,100R,R_0603_1608Metric,TBD,Provisional
+R4,100k,R_0603_1608Metric,TBD,Provisional

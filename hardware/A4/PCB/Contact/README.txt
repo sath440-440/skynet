@@ -1,0 +1,8 @@
+SKYNET | Contact A1 | Prototype for review
+Open Contact.kicad_pro in KiCad 10. Keep the custom rule and SkyContact.pretty beside the board.
+A.4 schematic connections retained. No mounting holes. Assumes an edge-retained 16 x 26 mm board, 1.6 mm FR4, two copper layers, 1 oz copper. Six top-side parts.
+Inspect the arm bracket, cable exit, grip and thermal interface before ordering. Avoid loading the silicon die directly. Test response time and temperature offset in the assembled arm. The back GND plane narrows near U1 to reduce thermal coupling to the rest of the board.
+Top view, connector facing down, origin upper left. U1 centre (9.0, 2.7) mm. A1 is lower right beside the dot. J1 left to right is 1 +3V3, 2 GND, 3 SCL, 4 SDA to Radio J4. Isolated connector anchors share one floating copper link. Check cable orientation. R1 and R2 are the shared I2C pull-ups. ADD0 grounded, address 0x48. ALERT unused.
+Review the YBG0006 land pattern with assembly services. TI TMP119 datasheet, package drawing 4226656/D, pages 43-44. https://www.ti.com/lit/ds/symlink/tmp119.pdf
+U1 pitch 0.40 mm, copper diameter 0.23 mm, mask opening 0.31 mm, paste diameter 0.25 mm. Confirm stencil process, 0.09 mm nominal mask web, DSBGA placement and joint inspection. No vias in the sensor pads. Board track minimum 0.15 mm, default net clearance 0.20 mm with U1 pad-pair rule 0.16 mm, actual pad gap 0.17 mm. Five plated vias with 0.35 mm drill. Check supplier process limits.
+CAM contains RS-274X Gerbers and Excellon drill data. Placement uses KiCad absolute coordinates in mm, top left of outline at (100,-70). Verify assembly rotation in supplier preview. Check MPN availability and cable mating. ERC and DRC are design checks only. Passive symbol definitions constrain ERC coverage.

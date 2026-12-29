@@ -1,0 +1,8 @@
+SKYNET Ambient A1 | Prototype review | KiCad 10
+Open Ambient.kicad_pro with the supplied local library and models. 32 x 20 mm rounded rectangle, R2 corners. Proposed 1.6 mm FR4, two layers, 1 oz. Top components, bottom ground fill with routed sections. J1 is a proposed JST SH side entry connector. Verify cable orientation and mating. Assembly coordinates are KiCad absolute, upper left (100,-70) mm. Simplified models are for visual review.
+Mount facing outward on an upper housing panel away from regulator heat, motor exhaust and headlight spill. Provide separate vent and light window, keep both sensors unobstructed and check readings in the assembled housing. Keep contaminants and coating off the humidity port. Review TI handling and assembly requirements and confirm placement nozzle, stencil and window geometry before fabrication.
+Radio J3 to J1 straight through. 1 3.3 V, 2 GND, 3 SCL, 4 SDA. HDC3020 0x44, OPT3001 0x45. Shared I2C pull-ups come from the TMP119 board. For standalone testing, provide pull-ups on both lines to 3.3 V if absent, starting at 4.7 kOhm and verifying rise time. Check both devices respond and compare readings under changing light and humidity.
+A.4 nets preserved. U1 pad 9 grounded. U2 exposed land shares pad 3 ground. J1 mounting tabs are floating. Holes are board-only. BOM labels proposed selections. Validate supplier tolerances and assembly orientation. ERC with passive symbols and PCB checks cannot establish physical performance.
+TI package drawings DEF0008A-C01 and DNP0006A
+https://www.ti.com/lit/ds/symlink/hdc3020.pdf
+https://www.ti.com/lit/ds/symlink/opt3001.pdf

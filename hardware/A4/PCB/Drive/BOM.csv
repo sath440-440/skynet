@@ -1,0 +1,12 @@
+Ref,Value,Footprint,Qty for four boards
+C1,100n,C_0805_2012Metric,4
+C2,22n,C_0805_2012Metric,4
+C3,100n / 50V,C_0805_2012Metric,4
+C4,100u / 35V,CP_Elec_8x10.5,4
+J1,MSP control,JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal,4
+R1,20k,R_0603_1608Metric,4
+R2,3.3k,R_0603_1608Metric,4
+R3,1.5k,R_0603_1608Metric,4
+U1,DRV8874PWPR,PWP0016J,4
+J2,Hand solder cable,Feed,4
+J3,Hand solder cable,Feed,4

@@ -1,0 +1,5 @@
+Lighting port,Pin,Source,Signal,Connector
+J1,1,Power_A1 J3.1,/5V_regulator/+5V,PH 2.00 mm via split
+J1,2,Power_A1 J3.2,GND,PH 2.00 mm via split
+J2,1,Main_A1 J20.1,/LIGHT_EN,SH 1.00 mm
+J2,2,Main_A1 J20.2,GND,SH 1.00 mm

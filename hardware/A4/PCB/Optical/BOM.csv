@@ -1,0 +1,41 @@
+Ref,Value,MPN or source ID,Assigned footprint,Assembly
+U1,OPT3101RHFR,OPT3101RHFR,Package_DFN_QFN:VQFN-28-1EP_4x5mm_P0.5mm_EP2.55x3.55mm,SMT
+C1,1u,0603B105K160CT,Capacitor_SMD:C_0603_1608Metric,SMT
+C2,100n,C0603X7R160-104KNE,Capacitor_SMD:C_0603_1608Metric,SMT
+FB1,1.5k @ 100MHz,BLM18HE152SN1D,Inductor_SMD:L_0603_1608Metric,SMT
+C5,1u,0603B105K160CT,Capacitor_SMD:C_0603_1608Metric,SMT
+C6,100n,C0603X7R160-104KNE,Capacitor_SMD:C_0603_1608Metric,SMT
+TP7,Test pad,TestPoint_Pad_D1.5mm,TestPoint:TestPoint_Pad_D1.5mm,Board feature
+C7,1u,0603B105K160CT,Capacitor_SMD:C_0603_1608Metric,SMT
+C8,100n,C0603X7R160-104KNE,Capacitor_SMD:C_0603_1608Metric,SMT
+TP8,Test pad,TestPoint_Pad_D1.5mm,TestPoint:TestPoint_Pad_D1.5mm,Board feature
+C3,1u,0603B105K160CT,Capacitor_SMD:C_0603_1608Metric,SMT
+C4,100n,C0603X7R160-104KNE,Capacitor_SMD:C_0603_1608Metric,SMT
+FB2,1.5k @ 100MHz,BLM18HE152SN1D,Inductor_SMD:L_0603_1608Metric,SMT
+FB5,1.5k @ 100MHz,BLM18HE152SN1D,Inductor_SMD:L_0603_1608Metric,SMT
+FB4,1.5k @ 100MHz,BLM18HE152SN1D,Inductor_SMD:L_0603_1608Metric,SMT
+FB6,1.5k @ 100MHz,BLM18HE152SN1D,Inductor_SMD:L_0603_1608Metric,SMT
+D1,SFH 4550,SFH 4550,LED_THT:LED_D5.0mm,THT
+FB3,1.5k @ 100MHz,BLM18HE152SN1D,Inductor_SMD:L_0603_1608Metric,SMT
+D2,SFH 213 FA,SFH 213 FA,LED_THT:LED_D5.0mm_Clear,THT
+C12,6p,0603CG6R0C500NT,Capacitor_SMD:C_0603_1608Metric,SMT
+C9,1u,0603B105K160CT,Capacitor_SMD:C_0603_1608Metric,SMT
+C10,100n,C0603X7R160-104KNE,Capacitor_SMD:C_0603_1608Metric,SMT
+R1,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,SMT
+R2,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,SMT
+R3,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,SMT
+R4,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,SMT
+R5,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,SMT
+J1,Host I2C,SM06B-SRSS-TB(LF)(SN),Connector_JST:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal,SMT
+C13,10u,CL10A106KP8NNNC,Capacitor_SMD:C_0603_1608Metric,SMT
+TP1,Test pad,TestPoint_Pad_D1.5mm,TestPoint:TestPoint_Pad_D1.5mm,Board feature
+TP2,Test pad,TestPoint_Pad_D1.5mm,TestPoint:TestPoint_Pad_D1.5mm,Board feature
+TP4,Test pad,TestPoint_Pad_D1.5mm,TestPoint:TestPoint_Pad_D1.5mm,Board feature
+TP3,Test pad,TestPoint_Pad_D1.5mm,TestPoint:TestPoint_Pad_D1.5mm,Board feature
+TP5,Test pad,TestPoint_Pad_D1.5mm,TestPoint:TestPoint_Pad_D1.5mm,Board feature
+TP6,Test pad,TestPoint_Pad_D1.5mm,TestPoint:TestPoint_Pad_D1.5mm,Board feature
+C11,1u,0603B105K160CT,Capacitor_SMD:C_0603_1608Metric,SMT
+H1,M2,MountingHole_2.2mm_M2,MountingHole:MountingHole_2.2mm_M2,Board feature
+H2,M2,MountingHole_2.2mm_M2,MountingHole:MountingHole_2.2mm_M2,Board feature
+U6,TPD2E2U06QDBZRQ1,TPD2E2U06QDBZRQ1,Package_TO_SOT_SMD:SOT-23-3,SMT
+U7,TPD2E2U06QDBZRQ1,TPD2E2U06QDBZRQ1,Package_TO_SOT_SMD:SOT-23-3,SMT
