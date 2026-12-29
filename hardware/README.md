@@ -2,6 +2,13 @@
 
 **Engineering review only.** The A.3 schematic baseline and the A.4 layout projects differ electrically. Use the schematic inside each PCB project when inspecting its layout.
 
+## TI follow-ups
+
+| TI follow-up | Status | Documents |
+| --- | --- | --- |
+| 1. Detailed schematic and pinout documentation | Complete | [Annotated schematics and wiring](Documentation/SKYNET_A3_Connected.pdf) · [Pinout reference](Documentation/SKYNET_A3_Pinout.pdf) |
+| 2. Revised INA240 current sensing calculations | Calculations complete | [Calculation sheet](Documentation/SKYNET_INA240_Calculations.pdf) · [ECR-001](Documentation/ECR-001.md) |
+
 ## Design files
 
 | Folder | Contents |
