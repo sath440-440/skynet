@@ -1,0 +1,83 @@
+Ref,Value,Schematic MPN (unverified),Layout footprint,Review
+J11,Feed,MX762-7.62-02P-GN01-Cu-PS-A,TerminalBlock_Wuerth:Wuerth_691311400102_P7.62mm,"Confirm mating family, pin 1 and land pattern"
+J12,Return,MX762-7.62-02P-GN01-Cu-PS-A,TerminalBlock_Wuerth:Wuerth_691311400102_P7.62mm,"Confirm mating family, pin 1 and land pattern"
+TP10,Test pad,TestPoint_Pad_1.0x1.0mm,TestPoint:TestPoint_Pad_D1.5mm,Verify package and rating
+J13,Stop interface,S4B-PH-K(LF)(SN),SkyPower:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal_B0,"Confirm mating family, pin 1 and land pattern"
+F2,1A,0451001.MRL,Fuse:Fuse_Littelfuse-NANO2-451_453,Verify package and rating
+R17,1k,0603WAF1001T5E,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+F8,1.5A,045101.5MRL,Fuse:Fuse_Littelfuse-NANO2-451_453,Verify package and rating
+J10,Ultrasonic,S2B-PH-K-S-GW,SkyPower:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal_B0,"Confirm mating family, pin 1 and land pattern"
+F3,4A,0451004.MRL,Fuse:Fuse_Littelfuse-NANO2-451_453,Verify package and rating
+J5,Front left,39291028,SkyPower:Molex_Mini-Fit_Jr_5569-02A2_2x01_P4.20mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+F4,4A,0451004.MRL,Fuse:Fuse_Littelfuse-NANO2-451_453,Verify package and rating
+J6,Front right,39291028,SkyPower:Molex_Mini-Fit_Jr_5569-02A2_2x01_P4.20mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+F5,4A,0451004.MRL,Fuse:Fuse_Littelfuse-NANO2-451_453,Verify package and rating
+J7,Rear left,39291028,SkyPower:Molex_Mini-Fit_Jr_5569-02A2_2x01_P4.20mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+F6,4A,0451004.MRL,Fuse:Fuse_Littelfuse-NANO2-451_453,Verify package and rating
+J8,Rear right,39291028,SkyPower:Molex_Mini-Fit_Jr_5569-02A2_2x01_P4.20mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+F7,8A,0451008.MRL,Fuse:Fuse_Littelfuse-NANO2-451_453,Verify package and rating
+J9,Arm,39291028,SkyPower:Molex_Mini-Fit_Jr_5569-02A2_2x01_P4.20mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+U2,TPSM63603RDHR,TPSM63603RDHR,SkyPower:RDH30,Verify package and rating
+C50,10u / 35V,10u / 35V,Capacitor_SMD:C_1210_3225Metric,Verify package and rating
+C51,10u / 35V,10u / 35V,Capacitor_SMD:C_1210_3225Metric,Verify package and rating
+C52,100n,100n,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+R50,13.0k,13.0k,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+C53,1u,1u,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+J3,Servo logic and lamps,Servo logic and lamps,SkyPower:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal_B0,"Confirm mating family, pin 1 and land pattern"
+C54,47u / 16V,47u / 16V,Capacitor_SMD:C_1210_3225Metric,Verify package and rating
+C55,47u / 16V,47u / 16V,Capacitor_SMD:C_1210_3225Metric,Verify package and rating
+C56,47u / 16V,47u / 16V,Capacitor_SMD:C_1210_3225Metric,Verify package and rating
+R51,40.2k,40.2k,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R52,10k,10k,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+TP5,Test pad,TP,TestPoint:TestPoint_Pad_D1.5mm,Verify package and rating
+J1,XT60,XT60PW-M,SkyPower:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal_B0,"Confirm mating family, pin 1 and land pattern"
+F1,MINI-holder,178.6764.0001,Fuse:Fuseholder_Blade_Mini_Keystone_3568,Verify package and rating
+TP1,Test pad,TestPoint_Pad_1.0x1.0mm,TestPoint:TestPoint_Pad_D1.5mm,Verify package and rating
+Q1,CSD18540Q5BT,CSD18540Q5BT,SkyPower:Q5B,Verify package and rating
+U4,LM74700QDBVRQ1,LM74700QDBVRQ1,Package_TO_SOT_SMD:SOT-23-6,Verify package and rating
+C25,1u,06035C105KAT2A,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+C26,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+C27,1u,06035C105KAT2A,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+D3,SMCJ15A-13-F,SMCJ15A-13-F,Diode_SMD:D_SMC,Verify package and rating
+TP12,Test pad,TestPoint_Pad_1.0x1.0mm,TestPoint:TestPoint_Pad_D1.5mm,Verify package and rating
+R15,2m,WSLP25122L000FEA,SkyPower:WSLP2512_1m_to_4m9,Verify package and rating
+U3,INA240A1DR,INA240A1DR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Verify package and rating
+TP3,Test pad,TestPoint_Pad_1.0x1.0mm,TestPoint:TestPoint_Pad_D1.5mm,Verify package and rating
+C23,100n,C0603X7R160-104KNE,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+R16,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+C24,10n,0603B103K500NT,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+TP6,Test pad,TestPoint_Pad_1.0x1.0mm,TestPoint:TestPoint_Pad_D1.5mm,Verify package and rating
+R1,68.1k,PTFR0603B68K1P9,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R2,8.2k,PTFR0603B8K20N9,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+C2,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+TP7,Test pad,TestPoint_Pad_1.0x1.0mm,TestPoint:TestPoint_Pad_D1.5mm,Verify package and rating
+J4,MCU telemetry,S04B-XASK-1(LF)(SN),Connector_JST:JST_XA_S04B-XASK-1_1x04_P2.50mm_Horizontal,"Confirm mating family, pin 1 and land pattern"
+TP2,Test pad,TestPoint_Pad_1.0x1.0mm,TestPoint:TestPoint_Pad_D1.5mm,Verify package and rating
+MH_0_0,M3,MountingHole_3.2mm_M3,MountingHole:MountingHole_3.2mm_M3,Verify package and rating
+MH_0_1,M3,MountingHole_3.2mm_M3,MountingHole:MountingHole_3.2mm_M3,Verify package and rating
+MH_1_0,M3,MountingHole_3.2mm_M3,MountingHole:MountingHole_3.2mm_M3,Verify package and rating
+MH_1_1,M3,MountingHole_3.2mm_M3,MountingHole:MountingHole_3.2mm_M3,Verify package and rating
+U5,TPS48111-Q1,TPS48111LQDGXRQ1,SkyPower:DGX19,TI catalog selection. Verify land and transient behavior
+R18,100R,100R,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+C28,22n / 50V,22n / 50V,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+R19,4.02k,4.02k,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R20,22k,22k,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R21,10k,10k,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R22,23.7k,23.7k,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+C29,10n,10n,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+R23,10R,10R,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+C30,100n / 25V,100n / 25V,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+Q2,CSD18540Q5B,CSD18540Q5BT,SkyPower:Q5B,TI catalog selection. Verify land and transient behavior
+U1,TPSM63603RDHR,TPSM63603RDHR,SkyPower:RDH30,Verify package and rating
+C40,10u / 35V,10u / 35V,Capacitor_SMD:C_1210_3225Metric,Verify package and rating
+C41,10u / 35V,10u / 35V,Capacitor_SMD:C_1210_3225Metric,Verify package and rating
+C42,100n,100n,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+R40,16.5k,16.5k,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+C43,1u,1u,Capacitor_SMD:C_0603_1608Metric,Verify package and rating
+J2,MSP and sensor bus,MSP and sensor bus,SkyPower:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal_B0,"Confirm mating family, pin 1 and land pattern"
+C44,47u / 16V,47u / 16V,Capacitor_SMD:C_1210_3225Metric,Verify package and rating
+C45,47u / 16V,47u / 16V,Capacitor_SMD:C_1210_3225Metric,Verify package and rating
+C46,47u / 16V,47u / 16V,Capacitor_SMD:C_1210_3225Metric,Verify package and rating
+R41,23.2k,23.2k,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+R42,10k,10k,Resistor_SMD:R_0603_1608Metric,Verify package and rating
+TP4,Test pad,TP,TestPoint:TestPoint_Pad_D1.5mm,Verify package and rating

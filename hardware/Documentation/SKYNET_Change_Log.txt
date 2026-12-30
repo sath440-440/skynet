@@ -3,3 +3,12 @@ ECR-001 | Agreed proposal, pending implementation and validation
 Power U3 INA240A1DR to INA240A2DR. R15 2 mOhm to 1.2 mOhm. Nominal 1.65 V + 0.060 V/A times signed current. Target 2.85 V at +20 A and 0.45 V at -20 A. Improve ADC utilization while reducing shunt dissipation. Confirm footprint, power rating, calibration, offset, reverse current path and protection before implementation. Update firmware conversion and BOM with the revision.
 ECR-002 | PDF documentation completed, electrical design unchanged
 SKYNET_A3_Connected.pdf and SKYNET_A3_Pinout.pdf. Added sheet margins, connector destinations, harness diagram and pin tables. All 679 original CSV entries matched. 52 additional ultrasonic entries from KiCad. Review external endpoints and Main J11.9 ARM_ALERT with no mate. No physical cable or fabrication approval.
+
+Power B.0 | Requires additional engineering review
+ECR-001 remains pending after shared protection review. Retain A1 and 2 mOhm.
+ECR-002 adds Power connector mapping and hold points. Physical mating pending.
+ECR-003 corrects R15 lands, sense taps and spreading vias.
+ECR-004 increases J1 tab and PH header annular rings.
+ECR-005 specifies U5 and Q2 ordering codes.
+ECR-006 widens telemetry routing with local clearance exceptions.
+See Engineering_Change_Log/Power B0 Change records.pdf. No fabrication release.
