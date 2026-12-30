@@ -12,3 +12,8 @@ ECR-004 increases J1 tab and PH header annular rings.
 ECR-005 specifies U5 and Q2 ordering codes.
 ECR-006 widens telemetry routing with local clearance exceptions.
 See Engineering_Change_Log/Power B0 Change records.pdf. No fabrication release.
+
+Power B.1 | ECR-001 implemented on iteration-two bench candidate
+U3 INA240A2DR; R15 1.2 mOhm; R19 2.23 kOhm; R22 39.7 kOhm.
+Controller companion scaling 0.060 V/A. Native design and software checks passed.
+Physical calibration, fault response and 20 A qualification pending. See hardware/Iteration_2/Power/Documentation.

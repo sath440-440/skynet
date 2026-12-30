@@ -1,0 +1,7 @@
+ECR-001 nominal recalculation from exported KiCad values
+Sensitivity 0.060000 V/A
+Output at -20/0/+20 A: 0.450 / 1.650 / 2.850 V
+OC 24.979 A; SCP 35.022 A
+Shunt at 20 A: 0.480 W
+12-bit ADC current LSB at 3.3 V: 13.428 mA
+Analytical nominal values; bench thresholds and discharge response pending.

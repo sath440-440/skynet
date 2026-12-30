@@ -1,0 +1,7 @@
+B.0 to B.1: 82 components, 248 matching pin assignments, 53 nets.
+Board geometry equality passed after normalizing four value/MPN pairs and the revision legend.
+R15: ('2m', 'WSLP25122L000FEA') -> ('1.2m', 'WSLP25121L200FEA')
+R19: ('4.02k', '4.02k') -> ('2.23k', 'TNPW06032K23BETA')
+R22: ('23.7k', '23.7k') -> ('39.7k', 'TNPW060339K7BEEA')
+U3: ('INA240A1DR', 'INA240A1DR') -> ('INA240A2DR', 'INA240A2DR')
+8192 valid firmware conversions and 7 invalid inputs passed. TI Arm Clang 4.0.4 Cortex-M0+ compile passed.
