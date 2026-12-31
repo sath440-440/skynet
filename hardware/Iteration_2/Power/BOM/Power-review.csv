@@ -1,6 +1,6 @@
 Ref,Value,Prototype MPN,Layout footprint,Review
-J11,Feed,691311400102,TerminalBlock_Wuerth:Wuerth_691311400102_P7.62mm,Wurth 691311400102; cable mate 691351400002. Only pin 1 is wired; pin 2 is NC.
-J12,Return,691311400102,TerminalBlock_Wuerth:Wuerth_691311400102_P7.62mm,Wurth 691311400102; cable mate 691351400002. Only pin 1 is wired; pin 2 is NC.
+J11,Feed,"GMKDS 3/ 2-7,62",SkyPower:Phoenix_Contact_1731721_P7.62mm,Phoenix Contact 1731721 fixed screw terminal. Pin 1 is VBAT_LOAD. Pin 2 is NC.
+J12,Return,"GMKDS 3/ 2-7,62",SkyPower:Phoenix_Contact_1731721_P7.62mm,Phoenix Contact 1731721 fixed screw terminal. Pin 1 returns switched positive to the actuator bus. Pin 2 is NC.
 TP10,Test pad,TestPoint_Pad_1.0x1.0mm,TestPoint:TestPoint_Pad_D1.5mm,PCB feature only; exclude from component order.
 J13,Stop interface,S4B-PH-K(LF)(SN),SkyPower:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal_B0,"Confirm mating family, pin 1 and land pattern"
 F2,1A,0451001.MRL,Fuse:Fuse_Littelfuse-NANO2-451_453,See prototype quote and assembly part number.
@@ -40,7 +40,7 @@ C26,100n,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,See prototype quote a
 C27,1u,06035C105KAT2A,Capacitor_SMD:C_0603_1608Metric,See prototype quote and assembly part number.
 D3,SMCJ15A-13-F,SMCJ15A-13-F,Diode_SMD:D_SMC,See prototype quote and assembly part number.
 TP12,Test pad,TestPoint_Pad_1.0x1.0mm,TestPoint:TestPoint_Pad_D1.5mm,PCB feature only; exclude from component order.
-R15,1.2m,WSLP25121L200FEA,SkyPower:WSLP2512_1m_to_4m9,External supply / assembly approval required. ECR-001 bench acceptance pending.
+R15,1.2m,LRBM25GFER0012S,SkyPower:NCT_LRBM25S_2512,"NCT large-electrode 2512, 1.2 milliohm, 1%, 3 W. Use NCT LRBM25(S) land pattern."
 U3,INA240A2DR,INA240A2DR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,ECR-001 candidate population. Bench acceptance pending.
 TP3,Test pad,TestPoint_Pad_1.0x1.0mm,TestPoint:TestPoint_Pad_D1.5mm,PCB feature only; exclude from component order.
 C23,100n,C0603X7R160-104KNE,Capacitor_SMD:C_0603_1608Metric,See prototype quote and assembly part number.
@@ -60,10 +60,10 @@ MH_1_1,M3,MountingHole_3.2mm_M3,MountingHole:MountingHole_3.2mm_M3,PCB feature o
 U5,TPS48111-Q1,TPS48111LQDGXRQ1,SkyPower:DGX19,TI catalog selection. Verify land and transient behavior
 R18,100R,RT0603BRD07100RL,Resistor_SMD:R_0603_1608Metric,See prototype quote and assembly part number.
 C28,22n / 50V,CC0603KRX7R9BB223,Capacitor_SMD:C_0603_1608Metric,See prototype quote and assembly part number.
-R19,2.23k,RN73H1JTTD2231A05,Resistor_SMD:R_0603_1608Metric,External supply / assembly approval required. ECR-001 bench acceptance pending.
+R19,2.23k,RT0805BRD072K23L,Resistor_SMD:R_0805_2012Metric,"Yageo RT thin film, 2.23 kilohm, 0.1%, 0805. ECR-001 bench acceptance pending."
 R20,22k,RC0603FR-0722KL,Resistor_SMD:R_0603_1608Metric,See prototype quote and assembly part number.
 R21,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,See prototype quote and assembly part number.
-R22,39.7k,TNPW060339K7BEEA,Resistor_SMD:R_0603_1608Metric,External supply / assembly approval required. ECR-001 bench acceptance pending.
+R22,39.7k,RT0603BRE0739K7L,Resistor_SMD:R_0603_1608Metric,"Yageo RT thin film, 39.7 kilohm, 0.1%, 0603. ECR-001 bench acceptance pending."
 C29,10n,0603B103K500NT,Capacitor_SMD:C_0603_1608Metric,See prototype quote and assembly part number.
 R23,10R,RC0603FR-0710RL,Resistor_SMD:R_0603_1608Metric,See prototype quote and assembly part number.
 C30,100n / 25V,CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric,See prototype quote and assembly part number.

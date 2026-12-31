@@ -1,57 +1,42 @@
-# SKYNET Power B.1 · two-board prototype estimate
+# SKYNET Power B.1 prototype assembly estimate
 
-**Ready for prototype fabrication review.** Cuprio estimated **$284.48** for five bare boards and assembly of two. Five fitted references have zero assembler stock. Replacing their allowances with distributor pricing gives **$288.20** for the board lot, or **$293.20** including four cable plugs. The assembler still needs to accept the external parts, soldering process and via treatment and issue a firm price.
+**Cuprio estimates $283.39 for five fabricated boards with two assembled.** The assembler catalog covers all 69 fitted references. Every one of the 40 purchasing lines has stock for Cuprio’s quoted purchase quantity, including overage. The price and inventory snapshot comes from 31 December 2026 at 04:31 UTC on the Power B1 prototype quote branch.
 
-## Cost basis
-
-Cuprio checked prices on 31 December 2026 UTC for revision 14 of the “Power B1 prototype quote” branch. The estimate uses JLCPCB Standard, top-side population, four layers, 1.6 mm thickness, ENIG and 2 oz outer / 1 oz inner copper. The native B.1 CAM files govern fabrication. The Cuprio branch descends from the imported A.4 review board and supplies the matching parts estimate.
-
-| Item | USD for the lot |
+| Lot cost | USD |
 | --- | ---: |
 | Five bare boards | 49.84 |
-| Assembly of two boards, including stencil, loading and quoted hand soldering | 100.41 |
-| Components at Cuprio's quoted prices | 134.23 |
-| **Cuprio estimate** | **284.48** |
-| Remove the allowance for five unavailable reference lines | −5.12 |
-| Add externally sourced headers and resistors | 8.84 |
-| **Working board budget** | **288.20** |
-| Four cable plugs, separate from assembly | 5.00 |
-| **Working budget including the plugs** | **293.20** |
+| Standard assembly of two boards, including stencil, feeder setup and the quoted manual soldering | 100.41 |
+| Components for two assemblies, including purchase minimums | 133.14 |
+| **Total** | **283.39** |
+| **Per assembled prototype, allocating the complete lot** | **141.70** |
 
-Individual Cuprio lines round to cents. The calculation uses the returned lot total. Shipping, tax, duty, extra consignment pieces or charges, selective wave soldering and any premium for planar filled/capped vias require vendor pricing. Stock is a snapshot and has not been reserved.
+The quote assumes a four-layer, 1.6 mm board with 2 oz outer and 1 oz inner copper, ENIG and top-side population. The purchasing quantities total 435 pieces for 138 placements. Cuprio priced each line from the assembler’s catalog. The factory sets the final price for via filling and capping, shipping, taxes and duties. Inventory can change before checkout. [Live Cuprio board](https://cuprio.dev/app/connect/0f0507cf-1033-4ae5-b9b9-243bfa704964) · [Cuprio estimate snapshot](../Verification/Cuprio-estimate.json) · [Two-board procurement BOM](../BOM/Two-board-procurement.csv)
 
-## What to source
+## How the five shortages were cleared
 
-| Fitted references | Selection and order quantity for this estimate | Availability and treatment |
-| --- | --- | --- |
-| U1, U2 | TI TPSM63603SRDHR, JLC C5219328, four | Exact TPSM63603RDHR showed zero at the checked LCSC and DigiKey listings. The native BOM uses the adjustable spread-spectrum variant in the same RDH package. Cuprio priced four at $62.46. If authorized stock of four exact originals becomes available before release, return both references to the original part in the BOM and ECAD together. |
-| Q1, Q2 | TI CSD18540Q5B, JLC C86513, four | Cuprio showed 30 available and priced four at $11.89. |
-| F1 | Keystone 3568, JLC C5249699, two | $3.34 included. Fit the 30 A MINI holder empty. The native footprint has four 1.78 mm plated holes on a 9.92 × 3.40 mm grid. Each blade contact uses two holes. |
-| J11, J12 | Würth 691311400102, DigiKey 732-2823-ND, four at $0.42 | $1.68 external. Native lands are the named Würth footprint, two 1.60 mm plated holes at 7.62 mm pitch. Use the manufacturer's wave process. Pin 1 of J11 carries VBAT_LOAD and pin 1 of J12 returns the switched positive actuator feed. Pin 2 of each is NC. |
-| Cable side | Würth 691351400002, DigiKey 732-2811-ND, four at $1.25 | $5.00 separate. Verify keyed orientation, harness termination and temperature rise at the intended current. The header rating is 20 A, equal to the board target. |
-| R15 | Vishay WSLP25121L200FEA, Mouser 71-WSLP25121L200FEA, two at $1.56 | $3.12 external. Retains the 1.2 mΩ shunt and its dedicated land pattern. |
-| R19 | KOA RN73H1JTTD2231A05, DigiKey 2019-RN73H1JTTD2231A05CT-ND, two at $1.37 | $2.74 external. 2.23 kΩ, 0.05%, 0603. |
-| R22 | Vishay TNPW060339K7BEEA, DigiKey 541-TNPW060339K7BEEACT-ND, five at $0.26 | $1.30 external. Two fitted, five budgeted to match the quote allowance. |
+The earlier purchasing estimate used distributor stock for R15, R19, R22 and the two Würth headers. Cuprio checked the assembler’s own inventory and continued to report shortages at those positions. The following four catalog lines cover all five positions.
 
-The procurement CSV covers all 69 fitted references per board, including every previously unpriced passive. The CPL contains 69 top-side placements, of which 14 are through-hole. The nine copper test pads and four mounting holes require no purchased parts. Manufacturer orientation review in the assembly preview remains necessary, especially for J1, J11/J12, Q1/Q2, U1/U2 and U5.
+| References | Stocked selection | JLC code | Fit on two | Quoted purchase | Available | Line USD |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| R15 | NCT LRBM25GFER0012S | C5121032 | 2 | 6 | 3,714 | 0.31 |
+| R19 | Yageo RT0805BRD072K23L | C865369 | 2 | 6 | 2,890 | 0.26 |
+| R22 | Yageo RT0603BRE0739K7L | C861872 | 2 | 20 | 3,207 | 0.58 |
+| J11, J12 | Phoenix Contact 1731721, GMKDS 3/ 2-7,62 | C5183940 | 4 | 4 | 91 | 2.87 |
 
-## Conditions for a prototype order
+**R15** retains the 1.2 mΩ nominal resistance and 1% tolerance in a 3 W shunt. Its large-electrode NCT land pattern calls for 3.1 × 4.0 mm lands with a 1.3 mm gap. The ideal dissipation at 20 A is 0.48 W. Board temperature and measured current-scale accuracy still require bench results. [NCT specification, section 15](https://atta.szlcsc.com/upload/public/pdf/source/20220802/2693C2EE618FE3489E564C832611E315.pdf#page=13)
 
-1. Obtain assembler acceptance of external R15/R19/R22 and J11/J12, its required extra quantity, packing and installation price. The two Würth headers need wave soldering. Cuprio's generic hand-solder allowance does not establish process acceptance.
-2. Obtain fab DFM and a price for the quoted copper weights, annular rings, clearances and 16 resin-filled, planarized, copper-capped vias listed in the fabrication schedule. These include off-center sites. Native KiCad marks each for fill and cap. Standard tenting leaves the pad surface unsuitable. Cuprio's JLCPCB preset also flags 0.8 mm silkscreen; inspect the legend preview. Its PCBWay preset rejects a 0.125 mm annular ring against its 0.15 mm rule; that alternate factory requires its own review.
-3. Confirm the spread-spectrum selection and the vendor placement preview before authorizing the build. Use the five-sheet native B.1 project and its matching RFQ archive. The four cable plugs are loose harness parts.
+**R19 and R22** retain the 2.23 kΩ and 39.7 kΩ nominal settings. R19 uses an 0805 footprint with 0.1% tolerance. R22 uses a 0603 footprint with 0.1% tolerance. ECR-001 retains the 60 mV/A nominal current scale and the 24.98 A overcurrent and 35.02 A short-circuit settings. The existing iteration-two firmware scaling applies. [R19 listing](https://jlcpcb.com/partdetail/C865369) · [R22 listing](https://jlcpcb.com/partdetail/C861872)
 
-## Physical acceptance after assembly
+**J11 and J12** use fixed screw terminals with one solder pin per pole, 7.62 mm pitch and 1.30 mm finished holes. The installed height is 18 mm. The harness conductors terminate directly in the board terminals and disconnect with a screwdriver. The two-board build uses four terminal blocks. J11 pin 1 carries VBAT_LOAD. J12 pin 1 returns the switched positive actuator feed. Pin 2 of each is NC. Phoenix Contact lists 24 A nominal at its nominal 2.5 mm² conductor size. Check the intended harness termination and contact temperature rise at 20 A. [Phoenix Contact product and drawing](https://www.phoenixcontact.com/us/products/1731721)
 
-The removable F1 element is intentionally deferred. Littelfuse 0297030.WXNV is a mechanically compatible 297-series 30 A candidate (approximately $0.22 for two, excluded). Approve the element against pack/BMS prospective short current, wire and connector protection, branch fuses and time-current coordination before battery testing. The holder can be assembled empty.
+## Other power parts
 
-Cuprio reported 203 of 203 routed connections, a Q2 gate-bias error and a Q1 bias advisory. It also flagged two acute routing bends. Native KiCad passed ERC and DRC with schematic parity under the project rules. The 248 pin assignments and the copper geometry match the previous B.1. Gate discharge changes and thermal redesign remain pending. Use the existing bench plan for Q2 turn-off, hot faults, 20 A temperature rise and protection thresholds. Check both regulator rails for startup, load-step response, ripple and ADC noise with the fitted S parts. Confirm effective MLCC capacitance under bias and C29 timing tolerance before protection sign-off.
+U1 and U2 use the adjustable spread-spectrum TPSM63603SRDHR, C5219328. Cuprio priced four at $62.46 with 22 available. The last sourcing check found zero stock of the original TPSM63603RDHR at the checked listings. At bring-up, verify startup, ripple, load-step response and ADC noise on both rails. Q1 and Q2 retain the CSD18540Q5B, C86513. Cuprio priced four at $11.89 with 32 available. [TI regulator device comparison](https://www.ti.com/lit/ds/symlink/tpsm63603.pdf) · [MOSFET listing](https://jlcpcb.com/partdetail/C86513)
 
-ECR-001 retains 60 mV/A, nominal 24.98 A overcurrent and 35.02 A short-circuit thresholds. No firmware scaling change is required for this sourcing revision.
+F1 remains the Keystone 3568, C5249699. Two empty holders cost $3.34. Select the removable fuse before battery testing using the actual pack fault capability, BMS response, harness ampacity and coordination with the branch fuses. [Keystone holder specifications](https://www.keyelco.com/product.cfm/product_id/306)
 
-## References
+## Checkout and prototype acceptance
 
-- [Keystone 3568 specifications](https://www.keyelco.com/product.cfm/product_id/306) and [mounting drawing in the Keystone catalog](https://www.keystone-europe.com/wp-content/uploads/2025/08/fuse-clips-contacts-holders.pdf#page=4).
-- [Würth PCB header](https://www.we-online.com/components/products/datasheet/691311400102.pdf) and [cable plug](https://www.we-online.com/components/products/datasheet/691351400002.pdf).
-- [TI regulator comparison and RDH pin functions](https://www.ti.com/lit/ds/symlink/tpsm63603.pdf), [exact regulator distributor listing](https://www.digikey.com/en/products/detail/texas-instruments/TPSM63603RDHR/15853817) and [JLC prototype variant](https://jlcpcb.com/partdetail/C5219328).
-- [Cuprio board](https://cuprio.dev/app/connect/0f0507cf-1033-4ae5-b9b9-243bfa704964). See Verification/Cuprio-estimate.json for the full returned quote and BOM/Two-board-procurement.csv for the selected source of each fitted item.
+1. Use the matching native B.1 Gerbers, separate PTH and NPTH drills, BOM and CPL from the RFQ archive. J11 moved 0.60 mm toward the board edge to clear Q2. The nominal J11 housing-to-edge margin is 0.10 mm. Check panel and enclosure clearance with the 18 mm housing and outward wire entry. Confirm the four-layer stack, Q1/Q2 and U1/U2 orientation, through-hole assembly and J11/J12 pin 1 in the vendor preview. The quote covers 55 SMD and 14 through-hole positions per board.
+2. Select Epoxy-filled & Capped (POFV) at JLCPCB. Have the fabricator price or acknowledge the 16 plated vias that require resin filling, planarization and copper capping. The fabrication schedule identifies the off-center vias as well as the centered ones. Confirm clearances and annular rings at the requested copper weights before releasing the order. [Fabrication notes](../Manufacturing/Fabrication-notes.txt) · [Via schedule](../BOM/Via-in-pad.csv)
+3. After assembly, measure Q2 turn-off, hot-fault behavior, threshold accuracy and steady-state 20 A heating. Cuprio flagged the Q2 gate’s missing passive bias path. ECR-001 stays open for bench acceptance. [Prototype checks](../Verification/Prototype-checks.txt) · [Bench plan](../Verification/Bench-plan.pdf)

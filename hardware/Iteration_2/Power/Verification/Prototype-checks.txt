@@ -1,7 +1,13 @@
-B.1 prototype RFQ comparison against the prior B.1 design
+SKYNET Power B.1 | stocked two-board assembly revision
 
-KiCad 10.0.9 ERC and DRC, including schematic parity, passed under the existing project rules. See the reports for ignored rule classes.
-The 82 schematic references and all 248 pin assignments across 53 nets match the previous B.1 export. The 69 fitted references have matching values and MPNs across schematic, PCB, BOM and a placement in the CPL. Two boards require 138 placements. Nine test pads and four mounting holes have zero purchasing quantity.
-Every PCB line matches the prior design after normalizing Value/MPN fields and the manufacturing fill/cap overrides on 16 existing vias. No pad, track, zone, drill, hole, outline or placement moved.
-U3 INA240A2DR and R15 1.2 milliohm retain 0.060 V/A. R19 2.23 kilohms and R22 39.7 kilohms retain nominal protection thresholds of 24.98 A and 35.02 A. The existing firmware scaling applies.
-Gate discharge, hot faults and continuous 20 A thermal performance await physical acceptance. See Bench-plan.pdf.
+KiCad 10.0.9 ERC reports zero errors and zero warnings. DRC with zone refill, all-track checks and schematic parity reports zero violations, zero unconnected pads and zero footprint errors under the project rules. See ERC.txt and DRC.txt for ignored rule classes.
+
+Compared with the prior B.1 RFQ, all 82 component references and 248 exported pin assignments match across 53 nets. All 69 fitted references match the Cuprio quote MPN and assembly supplier code in both the native schematic and PCB. Each has a matching top-side CPL row. Two boards require 138 placements. Nine test pads and four mounting holes are excluded from procurement.
+
+R15 uses the NCT LRBM25(S) large-electrode 2512 land dimensions of 3.10 x 4.00 mm per land with a 1.30 mm gap (manufacturer NQ-APS010 section 15). R19 uses KiCad's 0805 land pattern. R22 uses its existing 0603 land pattern. The electrical selections retain the 1.2 milliohm shunt, INA240A2 gain of 50, R19 at 2.23 kilohms and R22 at 39.7 kilohms. At 20 A, nominal shunt dissipation is 0.480 W. Nominal gain is 60 mV/A with 24.98 A OC and 35.02 A SCP. Both threshold resistors are specified at 0.1% for this population.
+
+J11/J12 use Phoenix Contact 1731721 fixed screw terminals. Each has two 1.30 mm finished plated holes at 7.62 mm pitch. Positive feed and switched return are on pin 1 of J11 and J12 respectively. Both pin 2s remain NC. The exported PTH drill hits match all four coordinates. J11 moved 0.60 mm toward the top edge for Q2 clearance. Native pad 1 is at (165.0,75.4) mm, rotation 180 degrees. J12 is at (173.0,144.0) mm, rotation 0 degrees. Origins are absolute in this text and editor Y increases downward; the CPL and drill exports use negative Y.
+
+Nominal clearance accounting from Phoenix's mechanical envelope is 0.60 mm between the J11 and Q2 bodies, 0.10 mm between their courtyards, 0.10 mm from the J11 body to the nearest outline and 0.70 mm at J12. These are nominal assembly dimensions. Check board/panel rail and enclosure clearance for component tolerances, 18 mm installed height, 5 mm solder tails and screwdriver/wire access. The local terminal and shunt 3D files represent nominal clearance envelopes. Inspect conductor-side orientation in the vendor assembly preview.
+
+The Gerbers were generated after saving the final zone refill. The existing schedule of 16 filled and copper-capped vias remains applicable. Separate PTH and NPTH drill files and all 11 Gerber layers were exported. Factory DFM and placement review remain pending. Cuprio's Q2 gate-bias finding and physical hot-fault, gate-discharge and continuous 20 A tests remain open in the bench plan.

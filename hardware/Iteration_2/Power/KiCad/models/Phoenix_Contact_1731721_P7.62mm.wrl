@@ -1,0 +1,5 @@
+#VRML V2.0 utf8
+# Nominal clearance envelope
+Transform { translation 1.500000 0.118110 3.543307 children [ Shape { appearance Appearance { material Material { diffuseColor 0.1 0.42 0.2 } } geometry Box { size 6.000000 4.409449 7.086614 } } ] }
+Transform { translation 0.000000 0.000000 -0.984252 children [ Shape { appearance Appearance { material Material { diffuseColor 0.65 0.65 0.65 } } geometry Box { size 0.354331 0.354331 1.968504 } } ] }
+Transform { translation 3.000000 0.000000 -0.984252 children [ Shape { appearance Appearance { material Material { diffuseColor 0.65 0.65 0.65 } } geometry Box { size 0.354331 0.354331 1.968504 } } ] }
