@@ -1,0 +1,27 @@
+SKYNET Power B.3 | Engineering review only
+
+Copy the entire Power folder at repository commit 30f789aa27cfda40c462c8ae819700ad237b54d4 and replace only KiCad/Power.kicad_pcb with the enclosed file. Open with KiCad 10.0.9. Retain B.1 as the control. Do not use the earlier fabrication package or via schedule for B.3.
+
+Both regulator sites now have six added PGND vias each in masked spaces beside lands, two nearby AGND vias per island with the B.2 top bridge removed, two extra VOUT vias each, and a revised bottom VLDOIN supply route. Each of four input capacitors gains one GND via. R15 uses the B.2 diagonal transition. No fitted parts moved. There are 200 through vias. Both faces request tenting. No fill or cap flags remain enabled.
+
+Nominal 32 um grid, each regulator separately. Columns show B.1 / B.2 / B.3.
+Local thermal resistance in K/W
+PGND 28+29      10.95  30.70  10.86
+All PGND         7.89  23.74   8.14
+AGND 27         43.32  60.21  37.86
+VOUT 30         24.99  27.27  25.39
+C40 or C50 GND  30.51  33.38  19.02
+
+Local DC resistance in milliohms
+PGND 28+29       .0776  .2858  .0793
+All PGND         .0567  .2214  .0596
+AGND 27          .3139  .5328  .2750
+VOUT 30          .2884  .3189  .2642
+C40 or C50 GND   .2597  .2914  .1460
+
+Run python comparison.py .032 from the extracted folder with NumPy, SciPy and Shapely. Also run .04 and .05. File indices 0/1/2 correspond to B.1/2/3. Each line gives index, regulator, net, grid pitch and plane depth in mm. GND vector order is 28+29, all PGND, left input capacitor, 27. VOUT order is pad 30, all outputs. Final number is top sheet transfer in milliohms to AGND under PGND excitation, referenced to an ideal plane.
+
+These are 2D local path comparisons. Uniform unit excitation over indicated lands, rectangular pad envelopes, 70 um top copper, ideal sinks via 20 um cylindrical barrel walls to first GND plane at 0.2 mm or bottom output at 1.6 mm, simplified FR4 thermal leakage to a fixed temperature plane, no fill credit. No actual plane spreading, package heat split, cooling, AC parasitics, full load temperature or fault stress. The .05 run includes alternative depth/plating pairs 0.10/0.025 and 0.30/0.018 mm. At those extremes PGND 28+29 changes from 5.03 to 7.66 and 17.24 to 14.00 K/W respectively between B.1 and B.3. Small nominal differences are mesh dependent.
+
+Before release obtain fabricator confirmation of stackup, mask registration, tenting under both modules, TP4/5 drill gaps and no fill charge. Inspect final mask, paste and drill files. Verify plane connectivity and switching return paths, hot full-load temperatures, ripple, startup, load steps, sense calibration, Q2 protection and 20 A bench criteria. Check the corrected J11/J12 CPL and physical panel. No manufacturing approval.
+

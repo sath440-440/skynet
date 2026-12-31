@@ -1,0 +1,58 @@
+action,net,x,y,diameter,drill,nearest screened land,hole gap mm
+Removed from position,GND,142.5,118.6,0.42,0.2,U2.29,-0.1
+Removed from position,GND,130.0,118.85,0.5,0.25,C41.2,-0.125
+Removed from position,GND,143.0,116.075,0.42,0.2,U2.27,-0.1
+Removed from position,GND,120.0,118.85,0.5,0.25,C40.2,-0.125
+Removed from position,GND,125.5,118.6,0.42,0.2,U1.29,-0.1
+Removed from position,GND,143.5,117.4,0.42,0.2,U2.28,-0.1
+Removed from position,GND,124.5,118.6,0.42,0.2,U1.29,-0.1
+Removed from position,GND,142.5,117.4,0.42,0.2,U2.28,-0.1
+Removed from position,GND,143.5,118.6,0.42,0.2,U2.29,-0.1
+Removed from position,GND,138.0,118.85,0.5,0.25,C50.2,-0.125
+Removed from position,GND,125.5,117.4,0.42,0.2,U1.28,-0.1
+Removed from position,GND,124.5,117.4,0.42,0.2,U1.28,-0.1
+Removed from position,GND,148.0,118.85,0.5,0.25,C51.2,-0.125
+Removed from position,GND,125.0,116.075,0.42,0.2,U1.27,-0.1
+Removed from position,VBAT_SENSED,146.0,84.0,0.5,0.25,R15.2,-0.125
+Removed from position,+3V3,125.0,119.925,0.42,0.2,U1.30,-0.1
+Removed from position,/5V_regulator/+5V,143.0,119.925,0.42,0.2,U2.30,-0.1
+New position,GND,140.46,118.37,0.42,0.2,U2.5,0.24
+New position,GND,141.925,118.7,0.42,0.2,U2.29,0.175
+New position,GND,125.945,116.085,0.42,0.2,U1.27,0.22
+New position,GND,130.65,119.43,0.5,0.25,C41.2,0.255
+New position,GND,143.945,116.085,0.42,0.2,U2.27,0.22
+New position,GND,142.055,116.085,0.42,0.2,U2.27,0.22
+New position,GND,126.03,116.66,0.42,0.2,U1.28,0.2324
+New position,GND,126.075,118.11,0.42,0.2,U1.29,0.175
+New position,GND,126.075,118.7,0.42,0.2,U1.29,0.175
+New position,GND,123.97,116.66,0.42,0.2,U1.28,0.2324
+New position,GND,119.35,119.43,0.5,0.25,C40.2,0.255
+New position,GND,123.925,118.11,0.42,0.2,U1.29,0.175
+New position,GND,131.449999,119.43,0.42,0.2,C41.2,0.28
+New position,GND,127.54,118.37,0.42,0.2,U1.17,0.24
+New position,GND,144.03,116.66,0.42,0.2,U2.28,0.2324
+New position,GND,145.54,118.99,0.42,0.2,U2.16,0.2401
+New position,GND,122.46,118.37,0.42,0.2,U1.5,0.24
+New position,GND,140.46,118.99,0.42,0.2,U2.6,0.2401
+New position,GND,145.54,118.37,0.42,0.2,U2.17,0.24
+New position,GND,144.075,118.11,0.42,0.2,U2.29,0.175
+New position,GND,149.45,119.43,0.42,0.2,C51.2,0.28
+New position,GND,136.55,119.43,0.42,0.2,C50.2,0.28
+New position,GND,141.925,118.11,0.42,0.2,U2.29,0.175
+New position,GND,137.35,119.43,0.5,0.25,C50.2,0.255
+New position,GND,127.54,118.99,0.42,0.2,U1.16,0.2401
+New position,GND,122.46,118.99,0.42,0.2,U1.6,0.2401
+New position,GND,141.97,116.66,0.42,0.2,U2.28,0.2324
+New position,GND,123.925,118.7,0.42,0.2,U1.29,0.175
+New position,GND,148.65,119.43,0.5,0.25,C51.2,0.255
+New position,GND,144.075,118.7,0.42,0.2,U2.29,0.175
+New position,GND,124.055,116.085,0.42,0.2,U1.27,0.22
+New position,GND,118.55,119.43,0.42,0.2,C40.2,0.28
+New position,VBAT_SENSED,145.5,84.5,0.5,0.25,R15.2,0.397
+New position,+3V3,126.0,120.18,0.42,0.2,U1.13,0.22
+New position,+3V3,124.0,119.69,0.42,0.2,U1.7,0.25
+New position,+3V3,124.0,120.18,0.42,0.2,U1.9,0.22
+New position,/5V_regulator/+5V,142.0,119.69,0.42,0.2,U2.7,0.25
+New position,/5V_regulator/+5V,144.0,120.18,0.42,0.2,U2.13,0.22
+New position,/5V_regulator/+5V,142.0,120.18,0.42,0.2,U2.9,0.22
+
