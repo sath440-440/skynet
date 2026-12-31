@@ -165,7 +165,7 @@
 				)
 			)
 		)
-		(property "MPN" "13.0k"
+		(property "MPN" "RC0603FR-0713KL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -686,7 +686,7 @@
 				)
 			)
 		)
-		(property "MPN" "TNPW06032K23BETA"
+		(property "MPN" "RN73H1JTTD2231A05"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -859,7 +859,7 @@
 				)
 			)
 		)
-		(property "MPN" "47u / 16V"
+		(property "MPN" "CS3225X7R476K160NRL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1322,7 +1322,7 @@
 				)
 			)
 		)
-		(property "MPN" "47u / 16V"
+		(property "MPN" "CS3225X7R476K160NRL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2127,7 +2127,7 @@
 				)
 			)
 		)
-		(property "MPN" "47u / 16V"
+		(property "MPN" "CS3225X7R476K160NRL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2300,7 +2300,7 @@
 				)
 			)
 		)
-		(property "MPN" "10k"
+		(property "MPN" "RC0603FR-0710KL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2457,7 +2457,7 @@
 				)
 			)
 		)
-		(property "MPN" "CSD18540Q5BT"
+		(property "MPN" "CSD18540Q5B"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3030,7 +3030,7 @@
 				)
 			)
 		)
-		(property "MPN" "100n"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3386,7 +3386,7 @@
 				)
 			)
 		)
-		(property "MPN" "10u / 35V"
+		(property "MPN" "CL32B106KBJNNWE"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3907,7 +3907,7 @@
 				)
 			)
 		)
-		(property "MPN" "10n"
+		(property "MPN" "0603B103K500NT"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4303,7 +4303,7 @@
 				)
 			)
 		)
-		(property "MPN" "47u / 16V"
+		(property "MPN" "CS3225X7R476K160NRL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4641,7 +4641,7 @@
 				)
 			)
 		)
-		(property "MPN" "MX762-7.62-02P-GN01-Cu-PS-A"
+		(property "MPN" "691311400102"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5006,7 +5006,7 @@
 				)
 			)
 		)
-		(property "MPN" "47u / 16V"
+		(property "MPN" "CS3225X7R476K160NRL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5179,7 +5179,7 @@
 				)
 			)
 		)
-		(property "MPN" "47u / 16V"
+		(property "MPN" "CS3225X7R476K160NRL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5352,7 +5352,7 @@
 				)
 			)
 		)
-		(property "MPN" "1u"
+		(property "MPN" "06035C105KAT2A"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6145,7 +6145,7 @@
 				)
 			)
 		)
-		(property "MPN" "23.2k"
+		(property "MPN" "RC0603FR-0723K2L"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6443,7 +6443,7 @@
 				)
 			)
 		)
-		(property "MPN" "10R"
+		(property "MPN" "RC0603FR-0710RL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6616,7 +6616,7 @@
 				)
 			)
 		)
-		(property "MPN" "10k"
+		(property "MPN" "RC0603FR-0710KL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7395,7 +7395,7 @@
 				)
 			)
 		)
-		(property "MPN" "10u / 35V"
+		(property "MPN" "CL32B106KBJNNWE"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7986,7 +7986,7 @@
 				)
 			)
 		)
-		(property "Value" "TPSM63603RDHR"
+		(property "Value" "TPSM63603SRDHR"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8031,7 +8031,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPSM63603RDHR"
+		(property "MPN" "TPSM63603SRDHR"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8395,7 +8395,7 @@
 				)
 			)
 		)
-		(property "MPN" "100R"
+		(property "MPN" "RT0603BRD07100RL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8568,7 +8568,7 @@
 				)
 			)
 		)
-		(property "MPN" "100n / 25V"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8741,7 +8741,7 @@
 				)
 			)
 		)
-		(property "MPN" "10u / 35V"
+		(property "MPN" "CL32B106KBJNNWE"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9262,7 +9262,7 @@
 				)
 			)
 		)
-		(property "MPN" "Servo logic and lamps"
+		(property "MPN" "S2B-PH-K-S(LF)(SN)"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9932,7 +9932,7 @@
 				)
 			)
 		)
-		(property "MPN" "40.2k"
+		(property "MPN" "RC0603FR-0740K2L"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10044,7 +10044,7 @@
 				)
 			)
 		)
-		(property "Value" "TPSM63603RDHR"
+		(property "Value" "TPSM63603SRDHR"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10089,7 +10089,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPSM63603RDHR"
+		(property "MPN" "TPSM63603SRDHR"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10453,7 +10453,7 @@
 				)
 			)
 		)
-		(property "MPN" "100n"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10972,7 +10972,7 @@
 				)
 			)
 		)
-		(property "MPN" "10k"
+		(property "MPN" "RC0603FR-0710KL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11674,7 +11674,7 @@
 				)
 			)
 		)
-		(property "MPN" "22k"
+		(property "MPN" "RC0603FR-0722KL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11847,7 +11847,7 @@
 				)
 			)
 		)
-		(property "MPN" "1u"
+		(property "MPN" "06035C105KAT2A"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11959,7 +11959,7 @@
 				)
 			)
 		)
-		(property "Value" "CSD18540Q5BT"
+		(property "Value" "CSD18540Q5B"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12004,7 +12004,7 @@
 				)
 			)
 		)
-		(property "MPN" "CSD18540Q5BT"
+		(property "MPN" "CSD18540Q5B"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -12303,7 +12303,7 @@
 				)
 			)
 		)
-		(property "MPN" "MX762-7.62-02P-GN01-Cu-PS-A"
+		(property "MPN" "691311400102"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13208,7 +13208,7 @@
 				)
 			)
 		)
-		(property "MPN" "MSP and sensor bus"
+		(property "MPN" "S2B-PH-K-S(LF)(SN)"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13647,7 +13647,7 @@
 				)
 			)
 		)
-		(property "MPN" "178.6764.0001"
+		(property "MPN" "3568"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15762,7 +15762,7 @@
 				)
 			)
 		)
-		(property "MPN" "16.5k"
+		(property "MPN" "RC0603FR-0716K5L"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15935,7 +15935,7 @@
 				)
 			)
 		)
-		(property "MPN" "22n / 50V"
+		(property "MPN" "CC0603KRX7R9BB223"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -16108,7 +16108,7 @@
 				)
 			)
 		)
-		(property "MPN" "10u / 35V"
+		(property "MPN" "CL32B106KBJNNWE"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -17893,6 +17893,8 @@
 		(size 0.42)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "GND")
 		(uuid "100084d9-140d-49e1-bb91-ca32e82d68bc")
 	)
@@ -17933,6 +17935,8 @@
 		(size 0.5)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "GND")
 		(uuid "202d69f7-c1a7-491f-9ac4-88880342bf9b")
 	)
@@ -17949,6 +17953,8 @@
 		(size 0.42)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "GND")
 		(uuid "2aa91094-c459-48b3-bcb4-92092f9738a7")
 	)
@@ -18037,6 +18043,8 @@
 		(size 0.5)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "GND")
 		(uuid "53cd5e26-8cba-4360-865e-9850d9fe013d")
 	)
@@ -18101,6 +18109,8 @@
 		(size 0.42)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "GND")
 		(uuid "708ef187-fb8d-4c0a-941c-154a2c1379d2")
 	)
@@ -18133,6 +18143,8 @@
 		(size 0.42)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "GND")
 		(uuid "7b11e757-e661-47fe-bbaa-be831505c8b5")
 	)
@@ -18141,6 +18153,8 @@
 		(size 0.42)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "GND")
 		(uuid "8148ba3a-bf75-4458-922a-cb9665d1c751")
 	)
@@ -18173,6 +18187,8 @@
 		(size 0.42)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "GND")
 		(uuid "8f8cc613-fbd6-4f41-8f30-46f70f18ec64")
 	)
@@ -18189,6 +18205,8 @@
 		(size 0.42)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "GND")
 		(uuid "9103d9f4-9776-43d7-951e-296facacbb95")
 	)
@@ -18197,6 +18215,8 @@
 		(size 0.5)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "GND")
 		(uuid "b2186719-d82c-45cb-894e-815cbe0f783e")
 	)
@@ -18245,6 +18265,8 @@
 		(size 0.42)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "GND")
 		(uuid "cdd7d31c-76b1-48d0-a55f-30184736074d")
 	)
@@ -18277,6 +18299,8 @@
 		(size 0.42)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "GND")
 		(uuid "d5c270c8-f6c3-4212-aaa4-68b319e4cd9c")
 	)
@@ -18317,6 +18341,8 @@
 		(size 0.5)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "GND")
 		(uuid "e471a2fc-7a22-4c4b-a0b8-f6816fc3fc38")
 	)
@@ -18333,6 +18359,8 @@
 		(size 0.42)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "GND")
 		(uuid "f2ec3d52-4734-41af-8509-aff26ba44e68")
 	)
@@ -18949,6 +18977,8 @@
 		(size 0.42)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "+3V3")
 		(uuid "10479128-fc78-47d2-a897-e78a50cd1dfb")
 	)
@@ -19173,6 +19203,8 @@
 		(size 0.42)
 		(drill 0.2)
 		(layers "F.Cu" "B.Cu")
+		(capping yes)
+		(filling yes)
 		(net "/5V_regulator/+5V")
 		(uuid "00dc102f-248f-4357-9138-4af5fc991925")
 	)

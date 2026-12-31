@@ -1,0 +1,7 @@
+B.1 prototype RFQ comparison against the prior B.1 design
+
+KiCad 10.0.9 ERC and DRC, including schematic parity, passed under the existing project rules. See the reports for ignored rule classes.
+The 82 schematic references and all 248 pin assignments across 53 nets match the previous B.1 export. The 69 fitted references have matching values and MPNs across schematic, PCB, BOM and a placement in the CPL. Two boards require 138 placements. Nine test pads and four mounting holes have zero purchasing quantity.
+Every PCB line matches the prior design after normalizing Value/MPN fields and the manufacturing fill/cap overrides on 16 existing vias. No pad, track, zone, drill, hole, outline or placement moved.
+U3 INA240A2DR and R15 1.2 milliohm retain 0.060 V/A. R19 2.23 kilohms and R22 39.7 kilohms retain nominal protection thresholds of 24.98 A and 35.02 A. The existing firmware scaling applies.
+Gate discharge, hot faults and continuous 20 A thermal performance await physical acceptance. See Bench-plan.pdf.
